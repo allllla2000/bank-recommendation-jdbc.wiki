@@ -35,8 +35,7 @@
 ## Диаграмма вариантов использования
 
 
-![Use Case Diagram](URL)
-![Upload image]()
+<img width="401" height="401" alt="use-case-diagram" src="https://github.com/user-attachments/assets/92af775e-35f2-4ceb-88d9-9fc94cd08349" />
 
 ---
 
