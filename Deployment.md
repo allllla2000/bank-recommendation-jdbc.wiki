@@ -33,7 +33,7 @@ JAR-файл будет создан в папке:
 
 target/team-jdbc-project-1.0.0.jar
 
-##Запуск приложения
+## Запуск приложения
 Способ 1: Запуск из IDE (для разработки)
 
 mvn spring-boot:run
@@ -44,7 +44,7 @@ java -jar target/team-jdbc-project-1.0.0.jar
 Способ 3: Запуск с переменными окружения
 java -jar -Dspring.profiles.active=prod target/team-jdbc-project-1.0.0.jar
 
-##Конфигурация Spring Boot
+## Конфигурация Spring Boot
 
 ###Основные переменные окружения:
 
@@ -65,7 +65,7 @@ SPRING_JDBC_PASSWORD=your_password
 SPRING_PROFILES_ACTIVE=prod
 SERVER_PORT=8080
 
-##Пример полного запуска
+## Пример полного запуска
 
 # Установка переменных окружения
 export SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/rules_db
