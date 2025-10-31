@@ -22,8 +22,8 @@
 ## Алгоритм работы рекомендаций
 
 ### Диаграмма деятельности (Activity Diagram)
-![Activity Diagram](activity-diagram.png)
-![Activity Diagram](URL)
+<img width="491" height="1141" alt="image" src="https://github.com/user-attachments/assets/f3c1796a-6b8f-46a0-b587-015768c02d63" />
+
 
 ### Описание процесса:
 1. **Получение запроса** на рекомендации (через API или бота)
