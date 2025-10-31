@@ -13,7 +13,6 @@
 
 ## Диаграмма компонентов
 
-![Component Diagram](URL)
 <img width="401" height="661" alt="component-diagram" src="https://github.com/user-attachments/assets/d67e1c6f-0b66-4139-9d56-94ee76e2e1c3" />
 
 
