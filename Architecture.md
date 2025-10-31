@@ -22,6 +22,7 @@
 ## Алгоритм работы рекомендаций
 
 ### Диаграмма деятельности (Activity Diagram)
+![Activity Diagram](activity-diagram.png)
 ![Activity Diagram](URL)
 
 ### Описание процесса:
